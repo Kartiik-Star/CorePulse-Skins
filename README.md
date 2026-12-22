@@ -4,7 +4,7 @@
 
 - **Live Skins Site:** https://kartiik-star.github.io/CorePulse-Skins/
 - **Main Desktop App (Win · Mac · Linux):** https://github.com/Kartiik-Star/CorePulse
-- **Interactive Web Demo:** https://kartiik-star.github.io/CorePulse-Demo/ (Repo: https://github.com/Kartiik-Star/CorePulse-Demo)
+- **Interactive Web Demo:** https://kartiik-star.github.io/CorePulse-Demo/
 - **License:** MIT (`Copyright (c) 2026 Kartiik`) — see [`LICENSE`](./LICENSE)
 - **Privacy:** **Zero data collection**, zero tracking, zero ads — see [`PRIVACY.md`](./PRIVACY.md)
 
