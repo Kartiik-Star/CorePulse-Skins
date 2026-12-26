@@ -44,13 +44,6 @@
 - **MIT License (`Copyright (c) 2026 Kartiik`):** Free to use and modify; you are legally required to keep `Copyright (c) 2026 Kartiik` and the MIT license notice in copies or substantial portions of the code.
 - **Help Qualify for Code Signing:** If StatDeck or these skins help you, please **share this project and [give StatDeck a Star on GitHub](https://github.com/Kartiik-Star/StatDeck)** so we can qualify for free SignPath Foundation code signing!
 
----
-
-<details>
-<summary><strong>For Maintainers: Hosting & Moderation Setup</strong></summary>
-
-1. Upload all files in this directory (including `.github/workflows/deploy-pages.yml` and `.github/ISSUE_TEMPLATE/skin-submission.yml`) to `Kartiik-Star/StatDeck-Skins`.
-2. In **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions** (or **Deploy from a branch → `main` → `/ (root)`**).
 3. Create 4 issue labels in **Issues → Labels**: `pending-review`, `on-hold`, `approved`, `rejected`.
 4. Never store private passwords or secrets inside `config.js`.
 
